@@ -123,14 +123,18 @@ All routes under `/api` (except `/api/auth/*`) require a signed-in user.
 
 ## Screenshots
 
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
+![Linked List Screenshot](screenshots/linkedList.png)
+
+![Stack Screenshot](screenshots/stack.png)
+
+![Queue Screenshot](screenshots/queue.png)
+
+![Max Heap Screenshot](screenshots/maxHeap.png)
+
 ---
 
 ## Author
 
-**Abdullah Choudhry**: DSA course project
+**Choudhry Abdullah**: DSA course project
 
 GitHub: [@abdullah4262](https://github.com/abdullah4262)
