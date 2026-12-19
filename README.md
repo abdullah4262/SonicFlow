@@ -123,8 +123,10 @@ All routes under `/api` (except `/api/auth/*`) require a signed-in user.
 
 ## Screenshots
 
-_Add screenshots of the library, the player and the DSA visualizer here._
-
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
 ---
 
 ## Author
