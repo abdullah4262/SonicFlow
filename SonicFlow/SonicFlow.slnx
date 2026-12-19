@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SonicFlow.DataStructures/SonicFlow.DataStructures.csproj" />
+  <Project Path="SonicFlow.Web/SonicFlow.Web.csproj" />
+</Solution>

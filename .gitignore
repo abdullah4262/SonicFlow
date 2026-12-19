@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user/
+
+# Don't publish user data or music
+SonicFlow/SonicFlow.Web/Data/*.db
+SonicFlow/SonicFlow.Web/Media/

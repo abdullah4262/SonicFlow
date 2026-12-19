@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SonicFlow</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305070a'/%3E%3Cpath d='M6 16h2M11 11v10M16 6v20M21 10v12M26 14v4' stroke='%234c8bff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="app">
+
+  <aside id="side">
+    <div class="brand">
+      <svg viewBox="0 0 32 20" width="30" height="19" aria-hidden="true"><path d="M2 10h2M8 5v10M14 1v18M20 4v12M26 8v4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>
+      <span>SonicFlow</span>
+    </div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <button class="btn-line" data-act="import"></button>
+      <small id="count"></small>
+      <div class="me" id="me"></div>
+    </div>
+  </aside>
+
+  <main id="main" tabindex="-1"></main>
+
+  <section id="np" aria-label="Now playing"></section>
+
+  <footer id="player">
+    <div class="p-song" id="p-song"></div>
+    <div class="p-mid">
+      <div class="p-ctrl">
+        <button class="icon-btn" data-act="repeat" id="b-repeat" title="Repeat playlist" aria-label="Repeat"></button>
+        <button class="icon-btn" data-act="prev" id="b-prev" title="Previous" aria-label="Previous"></button>
+        <button class="play-btn" data-act="toggle" id="b-play" title="Play / pause" aria-label="Play or pause"></button>
+        <button class="icon-btn" data-act="next" id="b-next" title="Next" aria-label="Next"></button>
+        <button class="icon-btn" data-act="expand" id="b-expand" title="Now playing" aria-label="Open now playing"></button>
+      </div>
+      <div class="p-seek">
+        <time id="t-cur">0:00</time>
+        <div class="wave" id="wave-bar" aria-label="Seek"></div>
+        <time id="t-dur">0:00</time>
+      </div>
+    </div>
+    <div class="p-vol"><span id="vol-ic"></span><input type="range" id="vol" min="0" max="1" step="0.01" value="0.8" aria-label="Volume"></div>
+  </footer>
+</div>
+
+<div id="auth" hidden>
+  <form id="auth-form">
+    <div class="wave" id="auth-wave" aria-hidden="true"></div>
+    <h1>SonicFlow</h1>
+    <p class="sub" id="auth-sub">Welcome back. Your music is waiting.</p>
+    <div class="seg" id="auth-seg"><button type="button" class="on" data-mode="login">Log in</button><button type="button" data-mode="register">Create account</button></div>
+    <label>Username<input id="au-user" maxlength="24" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+    <label>Password<input id="au-pass" type="password" autocomplete="current-password" required></label>
+    <p id="auth-err" role="alert"></p>
+    <button class="btn-blue" id="au-go">Log in</button>
+  </form>
+</div>
+<div id="menu" role="menu" hidden></div>
+<dialog id="dlg">
+  <form method="dialog" id="dlg-form">
+    <h3 id="dlg-title">New playlist</h3>
+    <input id="dlg-input" maxlength="60" placeholder="Name" autocomplete="off">
+    <div class="dlg-btns"><button type="button" value="cancel" class="btn-ghost" id="dlg-cancel">Cancel</button><button value="ok" class="btn-blue" id="dlg-ok">Create</button></div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<input type="file" id="coverfile" accept="image/png,image/jpeg,image/webp" hidden>
+<input type="file" id="file" accept=".mp3,.wav,.ogg,.m4a,.flac,.aac,audio/*" multiple hidden>
+<script src="js/app.js"></script>
+</body>
+</html>
