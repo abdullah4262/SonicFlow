@@ -131,5 +131,6 @@ All routes under `/api` (except `/api/auth/*`) require a signed-in user.
 
 ## Author
 
-**Abdullah**: DSA course project
+**Abdullah Choudhry**: DSA course project
+
 GitHub: [@abdullah4262](https://github.com/abdullah4262)
